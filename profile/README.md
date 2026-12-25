@@ -1,6 +1,4 @@
-<p align="center">
-  <a href="https://diction.one"><img src="https://raw.githubusercontent.com/DictionLabs/.github/main/profile/banner.png" width="100%" alt="Diction Labs. Say it. Send it. Diction, the voice keyboard for iPhone. Gateway, the server you run at home. Raccoon, transcription intelligence."></a>
-</p>
+# Diction Labs
 
 **Diction Labs is a speech and language lab.** We research how spoken words become clean written text, and we build the models, the server and the iPhone keyboard that put it to use.
 
